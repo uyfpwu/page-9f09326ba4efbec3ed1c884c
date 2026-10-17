@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-c4f177fd3a.quanshanrc.cn/sitemap.xml

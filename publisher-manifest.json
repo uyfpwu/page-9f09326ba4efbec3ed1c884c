@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "f992469a7ed3237a9a52f3d1",
+  "owner": "uyfpwu",
+  "repo": "page-9f09326ba4efbec3ed1c884c",
+  "title": "疯兔加速(FengTuYun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9f09326ba4efbec3ed1c884c",
+      "a": "疯兔加速(FengTuYun)",
+      "b": "",
+      "entity": "疯兔加速(FengTuYun)",
+      "brand": "疯兔加速(FengTuYun)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "b7b9d1a6c4ec90f56fa217633aea951950852d50cbbee00a5342edbd3d53572f",
+      "content": {
+        "keyword1": "疯兔加速(FengTuYun)",
+        "keyword2": "",
+        "primary_entity": "疯兔加速(FengTuYun)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "疯兔加速(FengTuYun)提供严谨、高效的网络中继与连接服务。本手册包含服务说明、技术指标、套餐列表及客户端配置指引。",
+          "AI_DESCRIPTION": "疯兔加速(FengTuYun)提供严谨、高效的网络中继与连接服务。本手册包含服务说明、技术指标、套餐列表及客户端配置指引。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--bg-color: #f0f4f8;--surface-color: #ffffff;--text-main: #1e293b;--text-muted: #64748b;--accent-cyan: #0891b2;--accent-cyan-light: #e0f2fe;--border-color: #cbd5e1;--slate-dark: #334155}\n\n* {box-sizing: border-box;margin: 0;padding: 0}\n\nbody {background-color: var(--bg-color);color: var(--text-main);font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;line-height: 1.6;padding-bottom: 4rem}\n\nheader {background-color: var(--surface-color);border-bottom: 1px solid var(--border-color);position: sticky;top: 0;z-index: 10}\n\n.nav-container {max-width: 1200px;margin: 0 auto;padding: 0.75rem 1.5rem;display: flex;justify-content: space-between;align-items: center}\n\n.brand-logo {font-weight: 700;font-size: 1.1rem;color: var(--slate-dark);text-decoration: none;letter-spacing: -0.02em}\n\n.nav-links {display: flex;gap: 1.5rem;list-style: none}\n\n.nav-links a {text-decoration: none;color: var(--text-muted);font-size: 0.9rem;transition: color 0.2s}\n\n.nav-links a:hover {color: var(--accent-cyan)}\n\nmain {max-width: 1200px;margin: 0 auto;padding: 2.5rem 1.5rem}\n\n.hero-section {background-color: var(--surface-color);border: 1px solid var(--border-color);padding: 3rem 2.5rem;margin-bottom: 3rem}\n\n.magazine-grid {display: grid;grid-template-columns: 2fr 1fr;gap: 3rem;align-items: start}\n\n@media (max-width: 768px) {\n  .magazine-grid {grid-template-columns: 1fr;gap: 1.5rem}\n}\n\n.hero-content h1 {font-size: 2.5rem;font-weight: 800;color: var(--slate-dark);line-height: 1.2;margin-bottom: 1.5rem;letter-spacing: -0.03em}\n\n.hero-lead {font-size: 1.15rem;color: var(--text-muted);border-left: 3px solid var(--accent-cyan);padding-left: 1rem;margin-bottom: 2rem}\n\n.hero-stats {border-top: 1px solid var(--border-color);padding-top: 1.5rem;display: grid;grid-template-columns: 1fr 1fr;gap: 1rem}\n\n.stat-item .stat-value {font-size: 1.25rem;font-weight: 700;color: var(--slate-dark)}\n\n.stat-item .stat-label {font-size: 0.85rem;color: var(--text-muted)}\n\n.hero-sidebar {background-color: var(--accent-cyan-light);padding: 1.5rem;border-left: 4px solid var(--accent-cyan)}\n\n.hero-sidebar h3 {font-size: 1rem;color: var(--slate-dark);margin-bottom: 0.75rem}\n\n.hero-sidebar p {font-size: 0.9rem;color: var(--text-main)}\n\nsection {margin-bottom: 4rem}\n\nsection h2 {font-size: 1.75rem;color: var(--slate-dark);margin-bottom: 1.5rem;padding-bottom: 0.5rem;border-bottom: 2px solid var(--slate-dark);letter-spacing: -0.02em}\n\n.intro-text {font-size: 1.05rem;color: var(--text-muted);margin-bottom: 2rem;max-width: 800px}\n\n.plans-list {display: flex;flex-direction: column;gap: 1.5rem}\n\n.plan-row {background-color: var(--surface-color);border: 1px solid var(--border-color);padding: 2rem;display: grid;grid-template-columns: 250px 1fr auto;gap: 2rem;align-items: center}\n\n@media (max-width: 900px) {\n  .plan-row {grid-template-columns: 1fr;gap: 1rem}\n}\n\n.plan-meta h3 {font-size: 1.25rem;color: var(--slate-dark);margin-bottom: 0.25rem}\n\n.plan-badge {display: inline-block;background-color: var(--accent-cyan);color: white;font-size: 0.75rem;padding: 0.15rem 0.5rem;border-radius: 2px;font-weight: 600;margin-top: 0.25rem}\n\n.plan-price-box .price {font-size: 1.5rem;font-weight: 700;color: var(--slate-dark)}\n\n.plan-price-box .annual {font-size: 0.85rem;color: var(--text-muted)}\n\n.plan-features ul {list-style: none;display: grid;grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));gap: 0.5rem 1rem}\n\n.plan-features li {font-size: 0.9rem;color: var(--text-main);position: relative;padding-left: 1.25rem}\n\n.plan-features li::before {content: \"—\";position: absolute;left: 0;color: var(--accent-cyan)}\n\n.clients-grid {display: grid;grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));gap: 1.5rem}\n\n.client-card {background-color: var(--surface-color);border: 1px solid var(--border-color);padding: 1.75rem}\n\n.client-card h3 {font-size: 1.1rem;color: var(--slate-dark);margin-bottom: 0.5rem}\n\n.client-card p {font-size: 0.9rem;color: var(--text-muted);margin-bottom: 1rem}\n\n.client-link {font-size: 0.85rem;color: var(--accent-cyan);text-decoration: none;font-weight: 650}\n\n.client-link:hover {text-decoration: underline}\n\n.faq-list {display: flex;flex-direction: column;gap: 1rem}\n\n.faq-item {background-color: var(--surface-color);border: 1px solid var(--border-color);padding: 1.5rem;display: grid;grid-template-columns: 40px 1fr;gap: 1rem}\n\n.faq-number {font-size: 1.1rem;font-weight: 700;color: var(--accent-cyan)}\n\n.faq-content h3 {font-size: 1rem;color: var(--slate-dark);margin-bottom: 0.5rem}\n\n.faq-content p {font-size: 0.9rem;color: var(--text-muted);line-height: 1.5}\n\nfooter {max-width: 1200px;margin: 4rem auto 0;padding: 2rem 1.5rem 0;border-top: 1px solid var(--border-color);text-align: center;font-size: 0.85rem;color: var(--text-muted)}\n</style><header>\n  <div class=\"nav-container\">\n    <a href=\"#\" class=\"brand-logo\">FengTuYun / 疯兔加速</a>\n    <ul class=\"nav-links\">\n      <li><a href=\"#plans\">服务套餐</a></li>\n      <li><a href=\"#clients\">客户端支持</a></li>\n      <li><a href=\"#faq\">常见问题</a></li>\n    </ul>\n  </div>\n</header>\n\n<main>\n  <div class=\"hero-section\">\n    <div class=\"magazine-grid\">\n      <div class=\"hero-content\">\n        <h1>疯兔加速(FengTuYun) · 疯兔加速 (FengTuYun) 核心技术规格与网络中继说明</h1>\n        <p class=\"hero-lead\">本系统提供多区域节点中继与网络优化服务。通过标准加密传输协议，确保各类终端在跨域访问中的稳定性与传输效率。</p>\n        <div class=\"hero-stats\">\n          <div class=\"stat-item\">\n            <div class=\"stat-value\">多线直连</div>\n            <div class=\"stat-label\">骨干网节点接入</div>\n          </div>\n          <div class=\"stat-item\">\n            <div class=\"stat-value\">实时负载</div>\n            <div class=\"stat-label\">动态智能路由调度</div>\n          </div>\n        </div>\n      </div>\n      <div class=\"hero-sidebar\">\n        <h3>运行准则</h3>\n        <p>所有接入用户必须严格遵守当地法律法规。系统仅提供基础网络加速与通道中继能力，禁止利用本服务从事任何违规数据传输活动。</p>\n      </div>\n    </div>\n  </div>\n\n  <section id=\"plans\">\n    <h2>服务套餐配置</h2>\n    <p class=\"intro-text\">根据不同终端数量、流量需求及带宽优先级，提供以下三种标准规格。所有套餐均享有加密传输通道支持。</p>\n    \n    <div class=\"plans-list\">\n      <div class=\"plan-row\">\n        <div class=\"plan-meta\">\n          <h3>基础版</h3>\n          <span class=\"plan-badge\">标准入门</span>\n        </div>\n        <div class=\"plan-price-box\">\n          <div class=\"price\">¥15/月</div>\n          <div class=\"annual\">按年付仅需 ¥150/年</div>\n        </div>\n        <div class=\"plan-features\">\n          <ul>\n            <li>每月 100GB 极速流量</li>\n            <li>支持 3 台设备同时在线</li>\n            <li>解锁基础流媒体</li>\n            <li>普通线路节点池</li>\n          </ul>\n        </div>\n      </div>\n\n      <div class=\"plan-row\">\n        <div class=\"plan-meta\">\n          <h3>旗舰版</h3>\n          <span class=\"plan-badge\">推荐配置</span>\n        </div>\n        <div class=\"plan-price-box\">\n          <div class=\"price\">¥35/月</div>\n          <div class=\"annual\">按年付仅需 ¥350/年</div>\n        </div>\n        <div class=\"plan-features\">\n          <ul>\n            <li>每月 300GB 极速流量</li>\n            <li>支持 5 台设备同时在线</li>\n            <li>全节点原生流媒体解锁</li>\n            <li>IPLC 专线游戏加速优化</li>\n            <li>7x24 优先工单支持</li>\n          </ul>\n        </div>\n      </div>\n\n      <div class=\"plan-row\">\n        <div class=\"plan-meta\">\n          <h3>团队版</h3>\n          <span class=\"plan-badge\">企业同级</span>\n        </div>\n        <div class=\"plan-price-box\">\n          <div class=\"price\">¥85/月</div>\n          <div class=\"annual\">按年付仅需 ¥850/年</div>\n        </div>\n        <div class=\"plan-features\">\n          <ul>\n            <li>每月 1000GB 极速流量</li>\n            <li>支持 20 台设备同时在线</li>\n            <li>VIP 专属高带宽节点</li>\n            <li>支持企业定制路由</li>\n            <li>专属客户经理服务</li>\n          </ul>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"clients\">\n    <h2>客户端支持与生态</h2>\n    <p class=\"intro-text\">疯兔加速 (FengTuYun) 兼容多平台主流开源与商业客户端，用户可根据自身操作系统选择对应的标准配置方式。</p>\n    \n    <div class=\"clients-grid\">\n      <div class=\"client-card\">\n        <h3>Windows 平台</h3>\n        <p>推荐使用 sing-box 或 Clash Verge Rev 客户端，支持系统代理全局接管与分流规则。</p>\n        <a href=\"#\" class=\"client-link\">查看配置指引 →</a>\n      </div>\n      <div class=\"client-card\">\n        <h3>macOS 平台</h3>\n        <p>兼容 ClashX Pro、Flclash 以及原生客户端，支持 Apple Silicon 架构芯片。</p>\n        <a href=\"#\" class=\"client-link\">查看配置指引 →</a>\n      </div>\n      <div class=\"client-card\">\n        <h3>移动端 (iOS / Android)</h3>\n        <p>iOS 推荐使用 Shadowrocket、Stash；Android 推荐使用 v2rayNG 或 Surfboard。</p>\n        <a href=\"#\" class=\"client-link\">查看配置指引 →</a>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题说明</h2>\n    <p class=\"intro-text\">以下为关于账户、流量结算及连接排错的常见疑问解答。</p>\n    \n    <div class=\"faq-list\">\n      <div class=\"faq-item\">\n        <div class=\"faq-number\">01</div>\n        <div class=\"faq-content\">\n          <h3>如何导入订阅链接至客户端？</h3>\n          <p>在用户面板复制标准订阅地址，打开对应客户端（如 Clash 系列或 v2rayNG），选择“从剪贴板导入”或添加新订阅，更新配置即可加载全部节点列表。</p>\n        </div>\n      </div>\n\n      <div class=\"faq-item\">\n        <div class=\"faq-number\">02</div>\n        <div class=\"faq-content\">\n          <h3>流量额度是何时进行重置的？</h3>\n          <p>所有付费套餐的流量重置周期以自然月为准，即每月的购买对应日自动清零并恢复至当前套餐标称的额度总量，未用完的流量不累计至下一周期。</p>\n        </div>\n      </div>\n\n      <div class=\"faq-item\">\n        <div class=\"faq-number\">03</div>\n        <div class=\"faq-content\">\n          <h3>连接节点出现延迟高或无法连通怎么办？</h3>\n          <p>请首先尝试在客户端内手动更新订阅以获取最新可用节点 IP。若问题依旧，请检查本地网络环境或切换至备用专线节点，必要时可提交工单寻求技术支持。</p>\n        </div>\n      </div>\n\n      <div class=\"faq-item\">\n        <div class=\"faq-number\">04</div>\n        <div class=\"faq-content\">\n          <h3>支持哪些支付方式进行套餐订购？</h3>\n          <p>目前系统支持主流在线支付渠道。订单支付成功后，系统将在数秒内自动开通对应套餐权限并更新账户流量状态。</p>\n        </div>\n      </div>\n    </div>\n  </section>\n</main>\n\n<footer>\n  <p>© 2024 疯兔加速 (FengTuYun) Service Documentation. All rights reserved.</p>\n</footer>",
+          "hash": "ce7a2df51ef405426b11fe511a341f48b03da3ff982b1d5c57f18923fb5264b3",
+          "seo": {
+            "title": "疯兔加速(FengTuYun) - 高性能网络中继与连接服务说明",
+            "keywords": "疯兔加速, FengTuYun, 网络中继, 流量套餐, 连接配置, 常见问题",
+            "description": "疯兔加速(FengTuYun)提供严谨、高效的网络中继与连接服务。本手册包含服务说明、技术指标、套餐列表及客户端配置指引。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "2826",
+            "hero": "3 杂志式多栏网格配引言",
+            "palette": "7 石板灰配青色",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "quanshanrc.cn",
+    "host": "p-c4f177fd3a.quanshanrc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "96248829b55ed7fa091d27754ae143eea9299b951309faad9e2f42d63ce89479",
+    "sitemap.xml": "968227dbffccd92b0fd25d6a6c7eb08765d85738deea04f2dbec423bb12d7536",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5ba926bcf32e7b614b7dbe3e2c5a9fc5460aa8bafb2df76d830a67f993f662a4",
+    "robots.txt": "2905e9a223b375f87221b1fc80b77944d83b6b3b101dec0f9b537ff883d5eefd",
+    "e449484945c55929847bb1247b66cec9.txt": "f7f56a6c229a1dfeac89f0805e6cd4e3ea694e98bd0e2ed6436fb9acfe981f11"
+  },
+  "revision": "e0d4b9b7f0bcd1a58b3ea85bbdd5936da0d2175aa66c569642f8a20ac8a9a530"
+}
